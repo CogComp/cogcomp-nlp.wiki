@@ -40,3 +40,11 @@ If you want the deployment script not to bother you next time you deploy, add th
     </server>
   </servers>     
 ```
+
+## Temporary deploys 
+This is for deploying a maven project with a new version while changing the version name in all project modules for example to `1.0.3-SNAPSHOT`. This is useful for testing the underlying maven projects such as lbjava which are not a module of our multi project but we often need to work on them/change them.  
+
+```bash 
+mvn versions:set -DnewVersion=1.0.3-SNAPSHOT
+mvn install
+```
