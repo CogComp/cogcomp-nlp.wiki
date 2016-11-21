@@ -46,3 +46,20 @@ To remove a remote branch from the server:
 ```
 git push origin :<the_remote_branch>
 ```
+
+## Get the total size of the repo
+
+```
+git count-objects -vH
+```
+As of Nov 20, 2016: 
+```
+count: 494
+size: 2.01 MiB
+in-pack: 22842
+packs: 10
+size-pack: 28.47 MiB
+prune-packable: 50
+garbage: 0
+size-garbage: 0 bytes
+```
