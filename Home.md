@@ -1,6 +1,6 @@
-#illinois-cogcomp-nlp
+# CogcompNLP
 
-Welcome to the illinois-cogcomp-nlp wiki!
+Welcome to the cogcomp-nlp wiki!
 
 Here we can share ideas, examples, code snippets or anything else related to the project.
 
