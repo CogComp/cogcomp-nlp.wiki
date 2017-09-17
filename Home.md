@@ -1,6 +1,6 @@
-# CogcompNLP
+# CogCompNLP
 
-Welcome to the cogcomp-nlp wiki!
+Welcome to the CogCompNLP wiki!
 
 Here we can share ideas, examples, code snippets or anything else related to the project.
 
