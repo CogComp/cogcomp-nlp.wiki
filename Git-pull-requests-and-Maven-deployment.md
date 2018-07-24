@@ -35,7 +35,7 @@ git push upstream master
 
 ## Using the deployment script  `deploy-artifacts.sh`: 
 Make sure you have the following two: 
- - ssh public key on the `bilbo`: for the script to set the permissions. 
+ - ssh public key on the server `legolas`: for the script to set the permissions. 
  - `settings.xml` file for maven, in your `.m2` folder, containing your username and password to our maven repository (bilbo). Here is a sample for this file: 
 ```
 <settings>
