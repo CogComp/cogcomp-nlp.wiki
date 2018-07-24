@@ -19,6 +19,19 @@ If everything looks ok, do the following:
    - `chmod -R 775 PROJECT-ID/PROJECT-VERSION`
    - `chgrp -R cs_danr PROJECT-ID/PROJECT-VERSION`
 
+## Quick deploy: 
+
+Follow the steps: 
+ 1. Increment the version: `./increment-pom-versions.sh`. This would update the CogCompNLP versions within all the `pom.xml` files in all the modules.
+ 2. Deploy the changes: `mvn deploy -Dmaven.test.skip=true`. This would compile the code, and would skip the tests for speed (assuming that you have already tested your code, and would deploy (i.e. package and upload) the artifacts to the maven repo (http://cogcomp.org/m2repo/edu/illinois/cs/cogcomp/). 
+ 3. Commit the version-change to the main repo: 
+```bash 
+git add pom.xml
+git add */pom.xml
+git add */*/pom.xml
+git commit -m 'manual version increment'
+git push upstream master
+```
 
 ## Using the deployment script  `deploy-artifacts.sh`: 
 Make sure you have the following two: 
