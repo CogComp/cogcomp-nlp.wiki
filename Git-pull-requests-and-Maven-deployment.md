@@ -14,8 +14,8 @@ If everything looks ok, do the following:
 - accept the merge request
 - deploy the project on Maven:
    - `mvn deploy site-deploy`
-   - `ssh bilbo`
-   - `cd /mounts/bilbo/disks/0/www/cogcomp/html/m2repo/edu/illinois/cs/cogcomp`
+   - `ssh legolas`
+   - `cd /srv/data/cogcomp/html/m2repo/edu/illinois/cs/cogcomp`
    - `chmod -R 775 PROJECT-ID/PROJECT-VERSION`
    - `chgrp -R cs_danr PROJECT-ID/PROJECT-VERSION`
 
